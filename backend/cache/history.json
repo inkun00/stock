@@ -1,5 +1,92 @@
 [
   {
+    "date": "2026-12-03",
+    "recommends": [
+      {
+        "rank": 1,
+        "code": "064400",
+        "name": "LG씨엔에스",
+        "entryPrice": 93000.0,
+        "riseProbability": 91.8,
+        "tags": [
+          "외인·기관 양매수",
+          "수급 8일 연속순매수",
+          "완전 정배열",
+          "5·20 골든크로스"
+        ],
+        "dayCloseReturn": 23.5,
+        "dayHighReturn": 25.3,
+        "hit": true
+      },
+      {
+        "rank": 2,
+        "code": "006360",
+        "name": "GS건설",
+        "entryPrice": 31850.0,
+        "riseProbability": 91.8,
+        "tags": [
+          "외인·기관 양매수",
+          "수급 2일 연속순매수",
+          "5·20 골든크로스",
+          "RSI 최적모멘텀(59.0)"
+        ],
+        "dayCloseReturn": 9.3,
+        "dayHighReturn": 11.1,
+        "hit": true
+      },
+      {
+        "rank": 3,
+        "code": "267260",
+        "name": "HD현대일렉트릭",
+        "entryPrice": 603000.0,
+        "riseProbability": 91.8,
+        "tags": [
+          "외인·기관 양매수",
+          "수급 3일 연속순매수",
+          "초강세 구간",
+          "볼린저밴드 상단돌파"
+        ],
+        "dayCloseReturn": 22.3,
+        "dayHighReturn": 24.1,
+        "hit": true
+      },
+      {
+        "rank": 4,
+        "code": "298040",
+        "name": "효성중공업",
+        "entryPrice": 2434000.0,
+        "riseProbability": 90.5,
+        "tags": [
+          "외인·기관 양매수",
+          "수급 6일 연속순매수",
+          "초강세 구간",
+          "볼린저밴드 상단돌파"
+        ],
+        "dayCloseReturn": 15.0,
+        "dayHighReturn": 16.8,
+        "hit": true
+      },
+      {
+        "rank": 5,
+        "code": "489790",
+        "name": "한화비전",
+        "entryPrice": 43050.0,
+        "riseProbability": 90.0,
+        "tags": [
+          "외인·기관 양매수",
+          "수급 5일 연속순매수",
+          "5·20 골든크로스",
+          "RSI 최적모멘텀(57.2)"
+        ],
+        "dayCloseReturn": 14.0,
+        "dayHighReturn": 15.8,
+        "hit": true
+      }
+    ],
+    "winRate": 80.0,
+    "avgHighReturn": 3.4
+  },
+  {
     "date": "2026-12-02",
     "recommends": [
       {
@@ -1646,93 +1733,6 @@
         ],
         "dayCloseReturn": -0.1,
         "dayHighReturn": 1.7,
-        "hit": true
-      }
-    ],
-    "winRate": 80.0,
-    "avgHighReturn": 3.4
-  },
-  {
-    "date": "2026-11-05",
-    "recommends": [
-      {
-        "rank": 1,
-        "code": "005300",
-        "name": "롯데칠성",
-        "entryPrice": 113500.0,
-        "riseProbability": 89.5,
-        "tags": [
-          "외인·기관 양매수",
-          "수급 6일 연속순매수",
-          "완전 정배열",
-          "볼린저밴드 상단돌파"
-        ],
-        "dayCloseReturn": 9.1,
-        "dayHighReturn": 10.9,
-        "hit": true
-      },
-      {
-        "rank": 2,
-        "code": "000080",
-        "name": "하이트진로",
-        "entryPrice": 16690.0,
-        "riseProbability": 89.2,
-        "tags": [
-          "외인·기관 양매수",
-          "수급 5일 연속순매수",
-          "완전 정배열",
-          "초강세 구간"
-        ],
-        "dayCloseReturn": 3.5,
-        "dayHighReturn": 5.3,
-        "hit": true
-      },
-      {
-        "rank": 3,
-        "code": "068270",
-        "name": "셀트리온",
-        "entryPrice": 214500.0,
-        "riseProbability": 88.1,
-        "tags": [
-          "기관 집중매수",
-          "수급 5일 연속순매수",
-          "완전 정배열",
-          "초강세 구간"
-        ],
-        "dayCloseReturn": 7.2,
-        "dayHighReturn": 9.1,
-        "hit": true
-      },
-      {
-        "rank": 4,
-        "code": "026960",
-        "name": "동서",
-        "entryPrice": 28700.0,
-        "riseProbability": 88.1,
-        "tags": [
-          "외인·기관 양매수",
-          "수급 4일 연속순매수",
-          "완전 정배열",
-          "RSI 최적모멘텀(65.0)"
-        ],
-        "dayCloseReturn": 2.9,
-        "dayHighReturn": 4.7,
-        "hit": true
-      },
-      {
-        "rank": 5,
-        "code": "021240",
-        "name": "코웨이",
-        "entryPrice": 108900.0,
-        "riseProbability": 87.9,
-        "tags": [
-          "외인·기관 양매수",
-          "수급 2일 연속순매수",
-          "완전 정배열",
-          "RSI 최적모멘텀(60.8)"
-        ],
-        "dayCloseReturn": 5.1,
-        "dayHighReturn": 6.9,
         "hit": true
       }
     ],
