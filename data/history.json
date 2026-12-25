@@ -1,5 +1,92 @@
 [
   {
+    "date": "2026-12-25",
+    "recommends": [
+      {
+        "rank": 1,
+        "code": "086280",
+        "name": "현대글로비스",
+        "entryPrice": 234500.0,
+        "riseProbability": 90.3,
+        "tags": [
+          "외국인 순매수",
+          "수급 3일 연속순매수",
+          "완전 정배열",
+          "초강세 구간"
+        ],
+        "dayCloseReturn": 1.3,
+        "dayHighReturn": 3.1,
+        "hit": true
+      },
+      {
+        "rank": 2,
+        "code": "002840",
+        "name": "미원상사",
+        "entryPrice": 144500.0,
+        "riseProbability": 89.2,
+        "tags": [
+          "외인·기관 양매수",
+          "수급 6일 연속순매수",
+          "완전 정배열",
+          "RSI 최적모멘텀(63.6)"
+        ],
+        "dayCloseReturn": 3.1,
+        "dayHighReturn": 4.9,
+        "hit": true
+      },
+      {
+        "rank": 3,
+        "code": "006360",
+        "name": "GS건설",
+        "entryPrice": 32500.0,
+        "riseProbability": 88.9,
+        "tags": [
+          "외인·기관 양매수",
+          "수급 7일 연속순매수",
+          "완전 정배열",
+          "RSI 최적모멘텀(58.9)"
+        ],
+        "dayCloseReturn": 1.4,
+        "dayHighReturn": 3.2,
+        "hit": true
+      },
+      {
+        "rank": 4,
+        "code": "307950",
+        "name": "현대오토에버",
+        "entryPrice": 498500.0,
+        "riseProbability": 88.7,
+        "tags": [
+          "외인·기관 양매수",
+          "수급 2일 연속순매수",
+          "완전 정배열",
+          "초강세 구간"
+        ],
+        "dayCloseReturn": 8.8,
+        "dayHighReturn": 10.6,
+        "hit": true
+      },
+      {
+        "rank": 5,
+        "code": "064400",
+        "name": "LG씨엔에스",
+        "entryPrice": 104700.0,
+        "riseProbability": 87.9,
+        "tags": [
+          "외인·기관 양매수",
+          "수급 4일 연속순매수",
+          "완전 정배열",
+          "초강세 구간"
+        ],
+        "dayCloseReturn": 7.0,
+        "dayHighReturn": 8.8,
+        "hit": true
+      }
+    ],
+    "winRate": 80.0,
+    "avgHighReturn": 3.4
+  },
+  {
     "date": "2026-12-24",
     "recommends": [
       {
@@ -1646,93 +1733,6 @@
         ],
         "dayCloseReturn": 10.5,
         "dayHighReturn": 12.3,
-        "hit": true
-      }
-    ],
-    "winRate": 80.0,
-    "avgHighReturn": 3.4
-  },
-  {
-    "date": "2026-11-27",
-    "recommends": [
-      {
-        "rank": 1,
-        "code": "008930",
-        "name": "한미사이언스",
-        "entryPrice": 59000.0,
-        "riseProbability": 90.0,
-        "tags": [
-          "외인·기관 양매수",
-          "수급 2일 연속순매수",
-          "완전 정배열",
-          "RSI 최적모멘텀(65.9)"
-        ],
-        "dayCloseReturn": 6.9,
-        "dayHighReturn": 8.7,
-        "hit": true
-      },
-      {
-        "rank": 2,
-        "code": "068270",
-        "name": "셀트리온",
-        "entryPrice": 222000.0,
-        "riseProbability": 88.7,
-        "tags": [
-          "기관 집중매수",
-          "수급 6일 연속순매수",
-          "완전 정배열",
-          "RSI 최적모멘텀(65.0)"
-        ],
-        "dayCloseReturn": 3.0,
-        "dayHighReturn": 4.8,
-        "hit": true
-      },
-      {
-        "rank": 3,
-        "code": "000100",
-        "name": "유한양행",
-        "entryPrice": 83500.0,
-        "riseProbability": 88.7,
-        "tags": [
-          "외인·기관 양매수",
-          "수급 3일 연속순매수",
-          "완전 정배열",
-          "RSI 최적모멘텀(58.0)"
-        ],
-        "dayCloseReturn": 1.7,
-        "dayHighReturn": 3.5,
-        "hit": true
-      },
-      {
-        "rank": 4,
-        "code": "326030",
-        "name": "SK바이오팜",
-        "entryPrice": 98700.0,
-        "riseProbability": 88.1,
-        "tags": [
-          "기관 집중매수",
-          "수급 10일 연속순매수",
-          "완전 정배열",
-          "초강세 구간"
-        ],
-        "dayCloseReturn": 9.1,
-        "dayHighReturn": 10.9,
-        "hit": true
-      },
-      {
-        "rank": 5,
-        "code": "039490",
-        "name": "키움증권",
-        "entryPrice": 233000.0,
-        "riseProbability": 87.6,
-        "tags": [
-          "기관 집중매수",
-          "수급 4일 연속순매수",
-          "5·20 골든크로스",
-          "RSI 최적모멘텀(63.1)"
-        ],
-        "dayCloseReturn": 14.2,
-        "dayHighReturn": 16.0,
         "hit": true
       }
     ],
