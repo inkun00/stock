@@ -1,13 +1,13 @@
 {
-  "analyzedAt": "2026-12-31 03:41:36",
-  "date": "2026-12-31",
+  "analyzedAt": "2027-01-01 03:47:12",
+  "date": "2027-01-01",
   "market": {
     "indexName": "KOSPI",
     "closePrice": "5,177.80",
     "compareToPreviousClosePrice": "-60.64",
     "fluctuationsRatio": "-1.16",
     "status": "CLOSE",
-    "updatedAt": "2026-12-31 03:41:36"
+    "updatedAt": "2027-01-01 03:47:14"
   },
   "totalCandidateCount": 257,
   "analyzedCount": 257,
